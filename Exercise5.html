@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Cart Qunatity</title>
+    </head>
+    <body>
+        <button onclick="
+        //quantity = quantity +1
+            console.log(`Cart Quantity: ${quantity}`);
+            ">Show Quantity</button>
+        <button onclick="
+        //quantity = quantity+1
+        quantity++;
+          console.log(`Cart Quantity:${quantity}`);
+        ">Add to Cart</button>
+        <button onclick="
+       // quantity = quantity+2
+        quantity += 2;
+        console.log(`Cart Quantity:${quantity}`);
+        ">+2</button>
+        <button onclick="
+        // quantity = quantity+3
+        quantity += 3;
+        console.log(`Cart Quantity:${quantity}`);
+        ">+3</button>
+
+        <button onclick="
+        quantity += 4;
+        console.log(`Cart Quantity:${quantity}`)">+4</button>
+        <button onclick="
+        quantity+=5;
+        console.log(`Cart Quantity:${quantity}`)">+5</button>
+
+        <button onclick="
+        //quantity -= 1
+        quantity --
+        console.log(`Cart Quantity:${quantity}`)">Remove from Cart</button>
+        <button onclick="
+        quantity-=2
+        console.log(`Cart Quantity:${quantity}`)">-2</button>
+        <button onclick="quantity-=3
+        console.log(`Cart Quantity:${quantity}`)">-3</button>
+
+        <button onclick="
+        
+        console.log('Cart is reset');
+        quantity = 0;
+        console.log(`Cart Quantity is:${quantity}`);
+        ">Reset Cart</button>
+        <script>
+            let quantity = 0;
+        </script>
+    </body>
+</html>
+
+
+
+
+
+
+
