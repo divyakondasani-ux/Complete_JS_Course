@@ -1,0 +1,62 @@
+/*FALSY Values - 0, '' ,NAN, undefined, null */
+
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <title>T&F_Terinary Operators</title>
+        
+    </head>
+    <body>
+        <script>
+            let var1;
+            console.log(var1);
+
+            console.log('text'/5)
+             
+             if(" "){
+                console.log('truthy');
+             }
+
+
+        </script>
+        <script>
+            //Shortcuts for If Statements
+            /*1.Ternary Operator ?:, Guard operator &&, Default operator || */
+            const var2 = true ? 'truthy':'falsy'
+            console.log(var2)
+
+            const var3 = 5 && 'hello';//hello
+            const var4 = 0 && 'hello';//0
+            const var5 = 5 && 0;//0
+
+            
+            console.log(var3)
+            console.log(var4)
+             console.log(var5)
+
+             let currency = 'INR' || "USD";
+             console.log(currency)//INR
+             let currency1 = '' || "USD";
+             console.log(currency1)//USD
+
+        </script>
+        
+
+    </body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
